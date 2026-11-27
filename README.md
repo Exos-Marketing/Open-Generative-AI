@@ -1,3 +1,13 @@
+> 🇧🇷 **Em português (Exos Marketing)**
+>
+> Estúdio de imagem e vídeo com IA, de código aberto (licença MIT), criado por Anil Matcha. Este é um fork mantido pela Exos Marketing; o original está em [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI).
+>
+> **O que é grátis de verdade:** os modelos abertos que rodam no seu computador pelo app de desktop (Settings → Local Models). Imagem roda até no Mac (motor sd.cpp); vídeo local precisa de placa de vídeo NVIDIA ou AMD (Wan2GP). **Os modelos de nuvem** (Kling, Veo, Sora etc.) passam pela MuAPI e **cobram por uso**.
+>
+> **Como começar:** baixe o app de desktop na seção "Download Desktop App" abaixo, ou peça ao Claude: *"me ajude a instalar o Open Generative AI e a configurar um modelo local"*.
+
+---
+
 # Open Generative AI — Unrestricted Open-Source Alternative to AI Video Platforms
 
 [![Powered by MuAPI](https://img.shields.io/badge/Powered%20by-MuAPI-6366f1?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMSAxNHYtNGgtMnYtMmg0djZoLTJ6bTAtOFY2aDJ2MmgtMnoiLz48L3N2Zz4=)](https://muapi.ai?utm_source=github&utm_medium=badge&utm_campaign=open-generative-ai)
